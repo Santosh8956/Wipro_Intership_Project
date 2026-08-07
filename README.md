@@ -46,7 +46,7 @@ Instead of typing a city name, users simply **speak the city name**, and the app
 ```text
 AI-Weather-Notifier/
 │
-├── main.py
+├── wheather report.py
 ├── README.md
 ├── requirements.txt
 └── screenshots/
